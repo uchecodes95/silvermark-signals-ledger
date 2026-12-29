@@ -1,0 +1,12 @@
+{
+  "buy_count": 7,
+  "chain_sha256": "2f4605a19a4e9c30a1b789b63d3d40589fcbfd2f7b45a2c3de8b62c274d3f341",
+  "exit_count": 0,
+  "options_count": 5,
+  "payload_sha256": "a7fb0e8907f7d0e45a9335fb196648085bf15538cb9486d0497dcb3520c10be6",
+  "prev_seal_sha256": "c32ec1321910325a131201f5dd09c638c601528cbcb19f4770480759a05a3b40",
+  "regime_status": "risk-on",
+  "sealed_at": "2026-12-29T21:31:12+00:00",
+  "session_date": "2026-12-29",
+  "short_seal": "a7fb0e8907f7d0e4"
+}
